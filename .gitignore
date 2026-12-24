@@ -1,0 +1,6 @@
+*.pth
+*.pt
+.env
+GVLiD_Preprocessed/
+__pycache__/
+.ipynb_checkpoints/
