@@ -1,0 +1,12 @@
+torch>=2.5.1
+timm
+albumentations
+opencv-python
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+Pillow
+tqdm
+groq
